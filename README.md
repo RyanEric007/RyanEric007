@@ -1,23 +1,20 @@
-<div align="center">
+# Ryan Johanides
 
-# Hi, I’m Ryan
+**Cybersecurity · Systems administration · Embedded systems**
 
-**Cybersecurity · Linux · Embedded systems**
+[Portfolio](https://darkentropy.org/) · [LinkedIn](https://www.linkedin.com/in/johanides/) · [Deployment runbook](https://github.com/RyanEric007/DarkEntropy#release-a-version)
 
-</div>
+I study information systems at Southern California Institute of Technology. I use my homelab to figure out how things work. When I catch myself setting up the same thing twice, I usually end up writing a script.
 
-I study information systems and use my homelab to figure out how things work. When I catch myself setting up the same thing twice, I usually end up writing a script.
+## [DarkEntropy](https://github.com/RyanEric007/DarkEntropy)
+
+My portfolio runs on a Raspberry Pi. I use Cloudflare Tunnel to route requests to Nginx in Docker and Bash to switch releases. The [runbook](https://github.com/RyanEric007/DarkEntropy) shows how I verify a deployment and recover if it fails.
 
 ## From my workbench
 
-| Project | What you’ll find |
+| Project | What I built |
 | --- | --- |
-| [ESP32](https://github.com/RyanEric007/ESP32) | A microcontroller dashboard, a millimeter-wave scanner, and Arduino experiments. |
-| [Kali on Docker](https://github.com/RyanEric007/Docker) | A command-line helper that launches a Kali Linux desktop in a browser on my Mac. |
-| [Everyday Configs](https://github.com/RyanEric007/EverydayConfigs) | Shell shortcuts and settings I take with me across Windows, Linux, and macOS. |
-
-## Data and local AI
-
-**[USAID Files Explorer](https://github.com/RyanEric007/USAID-EDA)** · Browse published activity records and search source quotations in a local Streamlit dashboard.
-
-**[LM Studio notebook](https://github.com/RyanEric007/Notebooks)** · Walk through loading a local model, chatting with it, and freeing up memory afterward.
+| [ESP32](https://github.com/RyanEric007/ESP32) | A microcontroller dashboard, a millimeter-wave scanner and Arduino experiments. |
+| [Everyday Configs](https://github.com/RyanEric007/EverydayConfigs) | Shell profiles and shortcuts I use across Windows, Linux and macOS. |
+| [USAID Files Explorer](https://github.com/RyanEric007/USAID-EDA) | A local Streamlit dashboard for searching published activity records and tracing quotations back to their sources. |
+| [LM Studio notebook](https://github.com/RyanEric007/Notebooks) | A walkthrough of loading a local model, chatting with it and freeing up memory afterward. |
